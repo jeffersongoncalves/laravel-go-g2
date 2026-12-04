@@ -2,6 +2,10 @@
 
 # Laravel Go G2
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-g2?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-g2/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-g2/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-g2/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-g2?style=flat-square)](LICENSE.md)
+
 [G2](https://www.g2.com) API client (data.g2.com) for [Laravel for Go](https://laravel.com/go). It covers:
 
 - reviews (survey responses)
